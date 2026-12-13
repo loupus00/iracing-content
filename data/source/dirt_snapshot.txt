@@ -1,17 +1,24 @@
 # Snapshot of iRacing support page "AI Content Available - Dirt"
-# Page modified: Wed, Sep 9, 2026 10:50 AM. Captured: 2026-10-29.
+# Page modified: Tue, Dec 8, 2026 at 9:54 AM. Captured: 2026-12-13.
 # Columns: car | track  (this page has no rain column)
 Dirt Legends Ford '34 Coupe|Bristol Motor Speedway
 Dirt Street Stock|Bristol Motor Speedway - 2021
+|Cedar Lake Speedway
 |Eldora Speedway
 |Fairbury Speedway
 |Huset's Speedway
 |Kevin Harvick's Kern Raceway
+|Knoxville Raceway
+|Kokomo Speedway - All Configs
 |Lanier National Speedway
 |Lernerville Speedway
 |Limaland Motorsports Park
+|Lincoln Speedway
 |Lucas Oil Speedway
 |Oswego Speedway
 |Port Royal Speedway
 |The Dirt Track at Charlotte
 |USA International Speedway
+|Volusia Speedway Park
+|Weedsport Speedway
+|Williams Grove Speedway

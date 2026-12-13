@@ -1,5 +1,5 @@
 # Snapshot of iRacing support page "AI Content Available - Asphalt"
-# Page modified: Wed, Sep 9, 2026 10:49 AM. Captured: 2026-10-29.
+# Page modified: Tue, Dec 8, 2026 at 9:55 AM. Captured: 2026-12-13.
 # Columns: car | car_rain | track | track_rain  (blank = empty cell on the page)
 Acura ARX-06 GTP|YES|Adelaide Street Circuit|YES
 Acura NSX GT3 EVO 22|YES|Auto Club Speedway - All Configs|Road-YES
@@ -25,28 +25,29 @@ Cadillac CTS-V Racecar||Circuit de Spa-Francorchamps - ALL 7 Configs|YES
 Cadillac V-Series.R GTP|YES|Circuit des 24 Heures du Mans - ALL Configs|YES
 Caterham Academy|YES|Circuit Gilles Villeneuve|YES
 Caterham 420R|YES|Circuit of the Americas - ALL Configs|YES
-Chevrolet Corvette C6.R GT1||Circuit Zandvoort - ALL Configs|YES
-Chevrolet Corvette C7 Daytona Prototype||Circuit Zolder - ALL Configs|YES
-Chevrolet Corvette C8.R GTE|YES|Circuito de Jerez - Angel Nieto - ALL Configs|YES
-Chevrolet Corvette Z06 GT3.R|YES|Concord Speedway|
-Dallara F3||Darlington Raceway|
-Dallara IL-15|YES|Daytona International Speedway - ALL Configs|Road- YES
-Dallara iR-01||Detroit Grand Prix at Belle Isle|YES
-Dallara IR18|YES|Donington Park Racing Circuit - ALL Configs|YES
-Dallara P217|YES|Dover International Speedway|
-EURO NASCAR V8GP|YES|EchoPark Speedway (ATL) - Oval, Oval '08, Legends Oval '08|
-Ferrari 296 Challenge|YES|Federated Auto Parts Raceway at I-55|
-Ferrari 296 GT3|YES|Five Flags Speedway|
-Ferrari 488 GTE|YES|Fuji International Speedway - ALL Configs|YES
-Ferrari 488 GT3 Evo 2020||Hickory Motor Speedway|
-Ferrari 499P|YES|Hockenheimring Baden-Württemberg - ALL Configs|YES
-FIA F4|YES|Homestead Miami Speedway - ALL Configs|Road- YES
-Ford GTE|YES|Hungaroring|YES
-Ford GT GT2||Indianapolis Motor Speedway - Open Wheel Oval, Oval, Road Course, Open Wheel Oval - 2009, Oval - 2009|Road- YES
-Ford GT GT3|YES|Iowa Speedway - Oval, 2011 Oval, 2011 Legends Infield|
-Ford Mustang GT3|YES|iRacing Superspeedway|
-Ford Mustang GT4|YES|Irwindale Speedway - ALL Configs|
-Ford Mustang FR500S|YES|Kansas Speedway - ALL Configs|Road- YES
+Chevrolet Corvette C6.R GT1||Circuit Paul Ricard - ALL Configs|YES
+Chevrolet Corvette C7 Daytona Prototype||Circuit Zandvoort - ALL Configs|YES
+Chevrolet Corvette C8.R GTE|YES|Circuit Zolder - ALL Configs|YES
+Chevrolet Corvette Z06 GT3.R|YES|Circuito de Jerez - Angel Nieto - ALL Configs|YES
+Dallara F3||Concord Speedway|
+Dallara IL-15|YES|Darlington Raceway|
+Dallara iR-01||Daytona International Speedway - ALL Configs|Road- YES
+Dallara IR18|YES|Detroit Grand Prix at Belle Isle|YES
+Dallara P217|YES|Donington Park Racing Circuit - ALL Configs|YES
+EURO NASCAR V8GP|YES|Dover International Speedway|
+Ferrari 296 Challenge|YES|EchoPark Speedway (ATL) - Oval, Oval '08, Legends Oval '08|
+Ferrari 296 GT3|YES|Federated Auto Parts Raceway at I-55|
+Ferrari 488 GTE|YES|Five Flags Speedway|
+Ferrari 488 GT3 Evo 2020||Fuji International Speedway - ALL Configs|YES
+Ferrari 499P|YES|Hickory Motor Speedway|
+FIA F4|YES|Hockenheimring Baden-Württemberg - ALL Configs|YES
+Ford GTE|YES|Homestead Miami Speedway - ALL Configs|Road- YES
+Ford GT GT2||Hungaroring|YES
+Ford GT GT3|YES|Indianapolis Motor Speedway - All Configs|Road- YES
+Ford Mustang GT3|YES|Iowa Speedway - Oval, 2011 Oval, 2011 Legends Infield|
+Ford Mustang GT4|YES|iRacing Superspeedway|
+Ford Mustang FR500S|YES|Irwindale Speedway - ALL Configs|
+Formula Renault 3.5||Kansas Speedway - ALL Configs|Road- YES
 Formula Renault 2.0||Kentucky Speedway|
 Formula Vee - Classic|YES|Kern County Raceway Park - Asphalt Track, Legends (both pavement configs)|
 Formula Vee - Conqueror|YES|Knockhill Racing Circuit - International, International Reverse, National, National Reverse|Road-YES
@@ -60,67 +61,69 @@ Hyundai Veloster N TC|YES|Lucas Oil Indianapolis Raceway Park - Oval|
 Indy Pro 2000 PM-18||Martinsville Speedway|
 Kia Optima||Miami International Autodrome - ALL Configs|YES
 Lamborghini Huracán GT3 EVO|YES|Michigan International Speedway|
-Late Model Stock||Mid-Ohio Sports Car Course - All Configs|YES
-Legends Ford '34 Coupe|YES|Misano World Circuit Marco Simoncelli - ALL Configs|YES
-Ligier JS P320|YES|Mobility Resort Motegi|Road- YES
-Lotus 49|YES|MotorLand Aragón - ALL Configs|YES
-Lotus 79|YES|Motorsport Arena Oschersleben ALL Configs|YES
-McLaren 570s GT4|YES|Mount Panorama Circuit|YES
-McLaren 720S GT3 EVO|YES|Myrtle Beach Speedway|
-Mercedes-AMG GT3 2020|YES|Nashville Fairgrounds Speedway - ALL Configs|
-Mercedes-AMG GT4|YES|Nashville Superspeedway|
-Mercedes-AMG W12 E Performance||New Hampshire Motor Speedway - Oval, Road Course, Road Course with North & Road Course with South Oval|Road-YES
-Mercedes-AMG W13 E Performance||New Smyrna Speedway|
-Mini Stock||North Wilkesboro Speedway - ALL Configs|
-Modified - SK||Nürburgring Combined - ALL Configs|YES
-NASCAR Truck Chevrolet Silverado||Nürburgring Grand-Prix-Strecke - BES/WEC, Grand Prix, Grand Prix w/out Arena, Kurzanbindung w/out Arena, Sprintstrecke|YES
-NASCAR Truck Ford F150||Nürburgring Nordschleife - Industriefahrten|YES
-NASCAR Truck Toyota Tundra||Okayama International Circuit- ALL Configs|YES
-NASCAR Cup Series Chevrolet Camaro ZL1||Oran Park Raceway - Grand Prix, Moto, North, North A, South|YES
-NASCAR Cup Series Ford Mustang||Oswego Speedway - both asphalt configs|
-NASCAR Cup Series Next Gen Chevrolet Camaro ZL1||Oulton Park Circuit - ALL Configs|YES
-NASCAR Cup Series Next Gen Ford Mustang||Oxford Plains Speedway|
-NASCAR Cup Series Next Gen Toyota Camry||Phillip Island Circuit|YES
-NASCAR Cup Series Toyota Camry||Phoenix Raceway - ALL Configs|
-NASCAR Gen 4 Chevrolet Monte Carlo - 2003||Pocono Raceway|
-NASCAR Gen 4 Ford Taurus - 2003||Portland International Raceway - ALL Configs|YES
-NASCAR Legends Buick LeSabre - 1987||Red Bull Ring - ALL Configs|YES
-NASCAR Legends Chevrolet Monte Carlo - 1987||Richmond Raceway|
-NASCAR Legends Ford Thunderbird - 1987||Road America - ALL Configs|YES
-NASCAR Legends Pontiac Grand Prix - 1987||Road Atlanta -ALL Configs|YES
-NASCAR Truck Ram||Rockingham Speedway - Oval, Oval - 2012|
-NASCAR Whelen Tour Modified||Rudskogen Motorsenter|YES
-NASCAR O'Reilly Chevrolet Camaro||Sandown International Motor Raceway|YES
-NASCAR O'Reilly Ford Mustang||Sachsenring|YES
-NASCAR O'Reilly Toyota Supra||Sebring International Raceway - ALL Configs|YES
-Nissan GTP ZX-T|YES|Shell V-Power Motorsport Park at The Bend- ALL Configs|YES
-Pontiac Solstice||Silverstone Circuit - ALL Configs|YES
-Pontiac Solstice - Rookie||Slinger Speedway- ALL Configs|
-Porsche 718 Cayman GT4 Clubsport MR|YES|Snetterton Circuit - 200, 300|YES
-Porsche 963 GTP|YES|Sonoma Raceway - ALL Configs, except RallyCross|YES
-Porsche 911 Cup (992.2)|YES|South Boston Speedway|
-Porsche 911 GT3 R (992)|YES|Southern National Motorsports Park|
-Porsche 911 RSR|YES|Stafford Motor Speedway - Full Course|
-Porsche 919||St. Petersburg Grand Prix|YES
-Qualcomm Circuit (Naval Base Coronado)|YES|Summit Point Raceway - ALL Configs|YES
-Radical SR8||Suzuka International Racing Course - ALL Configs|YES
-Radical SR10||Talladega Superspeedway|
-Ray FF1600|YES|Texas Motor Speedway - ALL Configs|
-Renault Clio R.S. V|YES|The Bullring|
-SCCA Spec Racer Ford||The Milwaukee Mile|Road- YES
-Silver Crown||Thompson Speedway Motorsports Park|
-Skip Barber Formula 2000|YES|Thruxton Circuit|YES
-SRX||Tsukuba Circuit - ALL Configs|YES
-Stock Car Pro Series Chevrolet Cruze||USA International Speedway -Asphalt|
-Stock Car Pro Series Toyota Corolla||Virginia International Raceway - ALL Configs|YES
-Street Stock||Watkins Glen International - ALL Configs|YES
-Street Stock - Casino, Eagle||WeatherTech Raceway at Laguna Seca|YES
-Super Formula Lights|YES|Willow Springs International Raceway|YES
-Super Formula SF23 - Toyota|YES|Winton Motor Raceway - ALL Configs|YES
-Super Formula SF23 - Honda|YES|World Wide Technology Raceway (Gateway) - Oval|
-Super Late Model||[Legacy] Kentucky Speedway - ALL Configs|
-Supercars Chevrolet Camaro Gen 3|YES|[Legacy] Silverstone Circuit - 2008 - ALL Configs|YES
-Supercars Ford Mustang Gen 3|YES|[Legacy] Texas Motor Speedway - 2009 - Legends Oval|
+Lamborghini Temerario GT3|YES|Mid-Ohio Sports Car Course - All Configs|YES
+Late Model Stock||Misano World Circuit Marco Simoncelli - ALL Configs|YES
+Legends Ford '34 Coupe|YES|Mobility Resort Motegi|Road- YES
+Ligier JS P320|YES|MotorLand Aragón - ALL Configs|YES
+Lotus 49|YES|Motorsport Arena Oschersleben ALL Configs|YES
+Lotus 79|YES|Mount Panorama Circuit|YES
+McLaren 570s GT4|YES|Myrtle Beach Speedway|
+McLaren 720S GT3 EVO|YES|Nashville Fairgrounds Speedway - ALL Configs|
+Mercedes-AMG GT3 2020|YES|Nashville Superspeedway|
+Mercedes-AMG GT4|YES|New Hampshire Motor Speedway - Oval, Road Course, Road Course with North & Road Course with South Oval|Road-YES
+Mercedes-AMG W12 E Performance||New Smyrna Speedway|
+Mercedes-AMG W13 E Performance||North Wilkesboro Speedway - ALL Configs|
+Mini Stock||Nürburgring Combined - ALL Configs|YES
+Modified - SK||Nürburgring Grand-Prix-Strecke - BES/WEC, Grand Prix, Grand Prix w/out Arena, Kurzanbindung w/out Arena, Sprintstrecke|YES
+NASCAR Truck Chevrolet Silverado||Nürburgring Nordschleife - Industriefahrten|YES
+NASCAR Truck Ford F150||Okayama International Circuit- ALL Configs|YES
+NASCAR Truck Toyota Tundra||Oran Park Raceway - Grand Prix, Moto, North, North A, South|YES
+NASCAR Cup Series Chevrolet Camaro ZL1||Oswego Speedway - both asphalt configs|
+NASCAR Cup Series Ford Mustang||Oulton Park Circuit - ALL Configs|YES
+NASCAR Cup Series Next Gen Chevrolet Camaro ZL1||Oxford Plains Speedway|
+NASCAR Cup Series Next Gen Ford Mustang||Phillip Island Circuit|YES
+NASCAR Cup Series Next Gen Toyota Camry||Phoenix Raceway - ALL Configs|
+NASCAR Cup Series Toyota Camry||Pocono Raceway|
+NASCAR Gen 4 Chevrolet Monte Carlo - 2003||Portland International Raceway - ALL Configs|YES
+NASCAR Gen 4 Ford Taurus - 2003||Red Bull Ring - ALL Configs|YES
+NASCAR Legends Buick LeSabre - 1987||Richmond Raceway|
+NASCAR Legends Chevrolet Monte Carlo - 1987||Road America - ALL Configs|YES
+NASCAR Legends Ford Thunderbird - 1987||Road Atlanta -ALL Configs|YES
+NASCAR Legends Pontiac Grand Prix - 1987||Rockingham Speedway - Oval, Oval - 2012|
+NASCAR Truck Ram||Rudskogen Motorsenter|YES
+NASCAR Whelen Tour Modified||Sandown International Motor Raceway|YES
+NASCAR O'Reilly Chevrolet Camaro||Sachsenring|YES
+NASCAR O'Reilly Ford Mustang||Sebring International Raceway - ALL Configs|YES
+NASCAR O'Reilly Toyota Supra||Shell V-Power Motorsport Park at The Bend- ALL Configs|YES
+Nissan GTP ZX-T|YES|Silverstone Circuit - ALL Configs|YES
+Pontiac Solstice||Slinger Speedway- ALL Configs|
+Pontiac Solstice - Rookie||Snetterton Circuit - 200, 300|YES
+Porsche 718 Cayman GT4 Clubsport MR|YES|Sonoma Raceway - ALL Configs, except RallyCross|YES
+Porsche 963 GTP|YES|South Boston Speedway|
+Porsche 911 Cup (992.2)|YES|Southern National Motorsports Park|
+Porsche 911 GT3 R (992)|YES|Stafford Motor Speedway - Full Course|
+Porsche 911 RSR|YES|St. Petersburg Grand Prix|YES
+Porsche 919||Summit Point Raceway - ALL Configs|YES
+Qualcomm Circuit (Naval Base Coronado)|YES|Suzuka International Racing Course - ALL Configs|YES
+Radical SR8||Talladega Superspeedway|
+Radical SR10|YES|Texas Motor Speedway - ALL Configs|
+Ray FF1600|YES|The Bullring|
+Renault Clio R.S. V|YES|The Milwaukee Mile|Road- YES
+SCCA Spec Racer Ford||Thompson Speedway Motorsports Park|
+Silver Crown||Thruxton Circuit|YES
+Skip Barber Formula 2000|YES|Tsukuba Circuit - ALL Configs|YES
+Sprint Car||USA International Speedway -Asphalt|
+SRX||Virginia International Raceway - ALL Configs|YES
+Stock Car Pro Series Chevrolet Cruze||Watkins Glen International - ALL Configs|YES
+Stock Car Pro Series Toyota Corolla||WeatherTech Raceway at Laguna Seca|YES
+Street Stock||Willow Springs International Raceway|YES
+Street Stock - Casino, Eagle||Winchester Speedway|
+Super Formula Lights|YES|Winton Motor Raceway - ALL Configs|YES
+Super Formula SF23 - Toyota|YES|World Wide Technology Raceway (Gateway) - Oval|
+Super Formula SF23 - Honda|YES|[Legacy] Kentucky Speedway - ALL Configs|
+Super Late Model||[Legacy] Silverstone Circuit - 2008 - ALL Configs|YES
+Supercars Chevrolet Camaro Gen 3|YES|[Legacy] Texas Motor Speedway - 2009 - Legends Oval|
+Supercars Ford Mustang Gen 3|YES||
 Toyota GR86|YES||
 USF 2000|||
 VW Jetta TDI Cup|||

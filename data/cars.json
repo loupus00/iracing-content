@@ -1290,6 +1290,30 @@
   "removed_on": ""
  },
  {
+  "id": "asphalt-formula-renault-3-5",
+  "name": "Formula Renault 3.5",
+  "surface": "asphalt",
+  "legacy": "no",
+  "rain": "no",
+  "ai_enabled": "yes",
+  "ai_added": "2026-12-13",
+  "ai_added_src": "detected",
+  "category": "Formula Car",
+  "category_source": "iracing.com",
+  "car_class": "Junior / Ladder",
+  "meta_source": "estimate",
+  "images": [
+   "images/cars/asphalt-formula-renault-3-5__1.jpg"
+  ],
+  "image_url": "https://s100.iracing.com/wp-content/uploads/2018/11/FR3.5-1024x576.jpg",
+  "detail_url": "https://www.iracing.com/cars/formula-renault-3-5/",
+  "site_name": "Formula Renault 3.5",
+  "site_label": "",
+  "status": "active",
+  "first_seen": "2026-12-13",
+  "removed_on": ""
+ },
+ {
   "id": "asphalt-formula-vee-classic",
   "name": "Formula Vee - Classic",
   "surface": "asphalt",
@@ -1567,12 +1591,36 @@
   "images": [
    "images/cars/asphalt-lamborghini-huracan-gt3-evo__1.jpg"
   ],
-  "image_url": "https://s100.iracing.com/wp-content/uploads/2020/12/LamborghiniHuracanGT3EVO-1024x576.jpg",
+  "image_url": "https://s100.iracing.com/wp-content/uploads/2026/12/lamborghini-huracan-gt3-evo-feature-1024x576.jpg",
   "detail_url": "https://www.iracing.com/cars/lamborghini-huracan-gt3-evo/",
   "site_name": "Lamborghini Huracán GT3 EVO",
   "site_label": "",
   "status": "active",
   "first_seen": "2026-10-29",
+  "removed_on": ""
+ },
+ {
+  "id": "asphalt-lamborghini-temerario-gt3",
+  "name": "Lamborghini Temerario GT3",
+  "surface": "asphalt",
+  "legacy": "no",
+  "rain": "yes",
+  "ai_enabled": "yes",
+  "ai_added": "2026-12-13",
+  "ai_added_src": "detected",
+  "category": "Sports Car",
+  "category_source": "iracing.com",
+  "car_class": "GT3",
+  "meta_source": "estimate",
+  "images": [
+   "images/cars/asphalt-lamborghini-temerario-gt3__1.jpg"
+  ],
+  "image_url": "https://s100.iracing.com/wp-content/uploads/2026/12/lamborghini-temerario-gt3-feature-1024x576.jpg",
+  "detail_url": "https://www.iracing.com/cars/lamborghini-temerario-gt3/",
+  "site_name": "Lamborghini Temerario GT3",
+  "site_label": "",
+  "status": "active",
+  "first_seen": "2026-12-13",
   "removed_on": ""
  },
  {
@@ -2732,7 +2780,7 @@
   "name": "Radical SR10",
   "surface": "asphalt",
   "legacy": "no",
-  "rain": "no",
+  "rain": "yes",
   "ai_enabled": "yes",
   "ai_added": "2023-06-05",
   "ai_added_src": "AI-enable date from initial release notes",
@@ -2917,6 +2965,30 @@
   "site_label": "",
   "status": "active",
   "first_seen": "2026-10-29",
+  "removed_on": ""
+ },
+ {
+  "id": "asphalt-sprint-car",
+  "name": "Sprint Car",
+  "surface": "asphalt",
+  "legacy": "no",
+  "rain": "no",
+  "ai_enabled": "yes",
+  "ai_added": "2026-12-13",
+  "ai_added_src": "detected",
+  "category": "NASCAR",
+  "category_source": "iracing.com",
+  "car_class": "Unclassified",
+  "meta_source": "",
+  "images": [
+   "images/cars/asphalt-sprint-car__1.jpg"
+  ],
+  "image_url": "https://s100.iracing.com/wp-content/uploads/2026/09/sprint-car-feature-1024x576.jpg",
+  "detail_url": "https://www.iracing.com/cars/sprint-car/",
+  "site_name": "Sprint Car",
+  "site_label": "",
+  "status": "active",
+  "first_seen": "2026-12-13",
   "removed_on": ""
  },
  {
@@ -3684,30 +3756,6 @@
   "removed_on": ""
  },
  {
-  "id": "site-formula-renault-3-5",
-  "name": "Formula Renault 3.5",
-  "surface": "unknown",
-  "legacy": "no",
-  "rain": "unknown",
-  "ai_enabled": "no",
-  "ai_added": "",
-  "ai_added_src": "",
-  "category": "Formula Car",
-  "category_source": "iracing.com",
-  "car_class": "Junior / Ladder",
-  "meta_source": "estimate",
-  "images": [
-   "images/cars/site-formula-renault-3-5__1.jpg"
-  ],
-  "image_url": "https://s100.iracing.com/wp-content/uploads/2018/11/FR3.5-1024x576.jpg",
-  "detail_url": "https://www.iracing.com/cars/formula-renault-3-5/",
-  "site_name": "Formula Renault 3.5",
-  "site_label": "",
-  "status": "active",
-  "first_seen": "2026-10-29",
-  "removed_on": ""
- },
- {
   "id": "site-formula-vee-sabre",
   "name": "Formula Vee – Sabre",
   "surface": "unknown",
@@ -4230,30 +4278,6 @@
   "image_url": "https://s100.iracing.com/wp-content/uploads/2013/01/Ruf-RT12-1024x576.jpg",
   "detail_url": "https://www.iracing.com/cars/ruf-rt-12-r/",
   "site_name": "RUF RT 12 R",
-  "site_label": "",
-  "status": "active",
-  "first_seen": "2026-10-29",
-  "removed_on": ""
- },
- {
-  "id": "site-sprint-car",
-  "name": "Sprint Car",
-  "surface": "unknown",
-  "legacy": "no",
-  "rain": "unknown",
-  "ai_enabled": "no",
-  "ai_added": "",
-  "ai_added_src": "",
-  "category": "NASCAR",
-  "category_source": "iracing.com",
-  "car_class": "Unclassified",
-  "meta_source": "",
-  "images": [
-   "images/cars/site-sprint-car__1.jpg"
-  ],
-  "image_url": "https://s100.iracing.com/wp-content/uploads/2026/09/sprint-car-feature-1024x576.jpg",
-  "detail_url": "https://www.iracing.com/cars/sprint-car/",
-  "site_name": "Sprint Car",
   "site_label": "",
   "status": "active",
   "first_seen": "2026-10-29",

@@ -1,5 +1,29 @@
 # Change log
 
+## 2026-12-13
+- car added to AI list: Formula Renault 3.5 (asphalt)
+- car added to AI list: Lamborghini Temerario GT3 (asphalt)
+- car added to AI list: Sprint Car (asphalt)
+- car changed: Radical SR10 (asphalt): rain 'no' -> 'yes'
+- car left catalog: Formula Renault 3.5
+- car left catalog: Sprint Car
+- track added to AI list: Circuit Paul Ricard (asphalt)
+- track added to AI list: Winchester Speedway (asphalt)
+- track added to AI list: Cedar Lake Speedway (dirt)
+- track added to AI list: Knoxville Raceway (dirt)
+- track added to AI list: Kokomo Speedway - All Configs (dirt)
+- track added to AI list: Lincoln Speedway (dirt)
+- track added to AI list: Volusia Speedway Park (dirt)
+- track added to AI list: Weedsport Speedway (dirt)
+- track added to AI list: Williams Grove Speedway (dirt)
+- track changed: Indianapolis Motor Speedway (asphalt): configs 'Open Wheel Oval, Oval, Road Course, Open Wheel Oval - 2009, Oval - 2009' -> 'All Configs'
+- track left catalog: Cedar Lake Speedway
+- track left catalog: Knoxville Raceway
+- track left catalog: Lincoln Speedway
+- track left catalog: Volusia Speedway Park
+- track left catalog: Weedsport Speedway
+- track left catalog: Williams Grove Speedway
+
 ## 2026-10-29
 - car added to AI list: Acura ARX-06 GTP (asphalt)
 - car added to AI list: Acura NSX GT3 EVO 22 (asphalt)

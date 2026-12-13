@@ -1,17 +1,17 @@
 {
- "updated": "2026-10-30",
+ "updated": "2026-12-13",
  "page_modified": {
-  "asphalt": "Wed, Sep 9, 2026 at 10:49 AM",
-  "dirt": "Wed, Sep 9, 2026 at 10:50 AM"
+  "asphalt": "Tue, Dec 8, 2026 at 9:55 AM",
+  "dirt": "Tue, Dec 8, 2026 at 9:54 AM"
  },
  "counts": {
   "cars": {
-   "ai": 139,
-   "total": 193
+   "ai": 142,
+   "total": 194
   },
   "tracks": {
-   "ai": 135,
-   "total": 159
+   "ai": 144,
+   "total": 162
   }
  },
  "meta_note": "car_class/track_type are estimates unless meta_source says otherwise; car category is iRacing's own when category_source is iracing.com"

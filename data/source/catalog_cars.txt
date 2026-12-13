@@ -1,6 +1,5 @@
-# Snapshot of https://www.iracing.com/cars/ (full catalog, AI and non-AI). Captured: 2026-10-29.
+# Snapshot of https://www.iracing.com/cars/ (full catalog, AI and non-AI). Captured: 2026-12-13.
 # Columns: category | name | detail_url | image_url | labels
-NASCAR | NASCAR Gen 4 Grand National | https://www.iracing.com/cars/nascar-gen-4-grand-national/ | https://s100.iracing.com/wp-content/uploads/2026/09/nascar-gen-4-grand-national-feature-1024x576.jpg |
 NASCAR | Next Gen NASCAR Cup Series Chevrolet Camaro ZL1 | https://www.iracing.com/cars/next-gen-nascar-cup-series-chevrolet-camaro/ | https://s100.iracing.com/wp-content/uploads/2026/09/nascar-nextgen-camaro2026-feature-1024x576.jpg |
 NASCAR | Next Gen NASCAR Cup Series Ford Mustang | https://www.iracing.com/cars/next-gen-nascar-cup-series-ford-mustang/ | https://s100.iracing.com/wp-content/uploads/2026/09/nascar-nextgen-fordmustangdarkhorse-feature-1024x576.jpg |
 NASCAR | Next Gen NASCAR Cup Series Toyota Camry | https://www.iracing.com/cars/next-gen-nascar-cup-series-toyota-camry/ | https://s100.iracing.com/wp-content/uploads/2026/09/nascar-nextgen-toyotacamry-feature-1024x576.jpg |
@@ -18,6 +17,7 @@ NASCAR | NASCAR Whelen Tour Modified | https://www.iracing.com/cars/nascar-whele
 NASCAR | SK Modified Car | https://www.iracing.com/cars/sk-modified/ | https://s100.iracing.com/wp-content/uploads/2012/11/SK-Mod-tile-1024x576.jpg |
 NASCAR | Gen 4 Chevrolet Monte Carlo – 2003 | https://www.iracing.com/cars/gen4-chevrolet-monte-carlo-2003/ | https://s100.iracing.com/wp-content/uploads/2026/03/nascargen4chevy-feature-1024x576.jpg |
 NASCAR | Gen 4 Ford Taurus – 2003 | https://www.iracing.com/cars/gen4-ford-taurus-2003/ | https://s100.iracing.com/wp-content/uploads/2026/03/nascargen4ford-feature-1024x576.jpg |
+NASCAR | NASCAR Gen 4 Grand National | https://www.iracing.com/cars/nascar-gen-4-grand-national/ | https://s100.iracing.com/wp-content/uploads/2026/09/nascar-gen-4-grand-national-feature-1024x576.jpg |
 NASCAR | NASCAR Legends Buick LeSabre – 1987 | https://www.iracing.com/cars/nascar-1987-buick-lesabre/ | https://s100.iracing.com/wp-content/uploads/2022/03/NASCAR_Buick_LeSabre_1987-1024x576.jpg |
 NASCAR | NASCAR Legends Ford Thunderbird – 1987 | https://www.iracing.com/cars/nascar-1987-ford-thunderbird/ | https://s100.iracing.com/wp-content/uploads/2020/06/Ford_Thunderbird_1987-1024x576.jpg |
 NASCAR | NASCAR Legends Pontiac Grand Prix – 1987 | https://www.iracing.com/cars/nascar-1987-pontiac-grand-prix/ | https://s100.iracing.com/wp-content/uploads/2023/09/87PontiacGrandPrix-feature-1024x576.jpg |
@@ -44,8 +44,7 @@ NASCAR | NASCAR Xfinity Series Chevrolet Impala SS – Circa 2011 | https://www.
 NASCAR | NASCAR Truck Chevrolet Silverado – 2008 | https://www.iracing.com/cars/nascar-truck-chevrolet-silverado-2008/ | https://s100.iracing.com/wp-content/uploads/2020/05/included_ChevroletSilverado2008_legacy-1024x576.jpg |
 NASCAR | C&R Racing Silver Crown Car | https://www.iracing.com/cars/cr-racing-silver-crown-car/ | https://s100.iracing.com/wp-content/uploads/2012/11/Silver-Crown-1024x576.jpg |
 NASCAR | Sprint Car | https://www.iracing.com/cars/sprint-car/ | https://s100.iracing.com/wp-content/uploads/2026/09/sprint-car-feature-1024x576.jpg |
-Sports Car | Caterham 420R | https://www.iracing.com/cars/caterham-420r/ | https://s100.iracing.com/wp-content/uploads/2026/09/caterham-420r-feature-1024x576.jpg |
-Sports Car | Caterham Academy | https://www.iracing.com/cars/caterham-academy/ | https://s100.iracing.com/wp-content/uploads/2026/09/caterham-academy-feature-1024x576.jpg |
+Sports Car | Lamborghini Temerario GT3 | https://www.iracing.com/cars/lamborghini-temerario-gt3/ | https://s100.iracing.com/wp-content/uploads/2026/12/lamborghini-temerario-gt3-feature-1024x576.jpg |
 Sports Car | Aston Martin Vantage GT3 EVO | https://www.iracing.com/cars/aston-martin-vantage-gt3-evo/ | https://s100.iracing.com/wp-content/uploads/2026/09/aston-martin-vantageevogt3-feature-1024x576.jpg |
 Sports Car | Ford Mustang GT4 | https://www.iracing.com/cars/ford-mustang-gt4/ | https://s100.iracing.com/wp-content/uploads/2026/03/ford-mustang-gt4-feature-1024x576.jpg |
 Sports Car | Acura NSX GT3 EVO 22 | https://www.iracing.com/cars/acura-nsx-gt3-evo22/ | https://s100.iracing.com/wp-content/uploads/2024/12/acura-nsx-gt3-evo22-feature-1024x576.jpg |
@@ -54,7 +53,7 @@ Sports Car | BMW M4 GT3 EVO | https://www.iracing.com/cars/bmw-m4-gt3-evo/ | htt
 Sports Car | Chevrolet Corvette Z06 GT3.R | https://www.iracing.com/cars/chevrolet-corvette-z06-gt3r/ | https://s100.iracing.com/wp-content/uploads/2024/06/corvette-z06-gt3.r-feature-1024x576.jpg |
 Sports Car | Ferrari 296 GT3 | https://www.iracing.com/cars/ferrari-296-gt3/ | https://s100.iracing.com/wp-content/uploads/2023/09/Ferrari296GT3-feature-1-1024x576.jpg |
 Sports Car | Ford Mustang GT3 | https://www.iracing.com/cars/ford-mustang-gt3/ | https://s100.iracing.com/wp-content/uploads/2026/03/ford-mustang-gt3-feature-1024x576.jpg |
-Sports Car | Lamborghini Huracán GT3 EVO | https://www.iracing.com/cars/lamborghini-huracan-gt3-evo/ | https://s100.iracing.com/wp-content/uploads/2020/12/LamborghiniHuracanGT3EVO-1024x576.jpg |
+Sports Car | Lamborghini Huracán GT3 EVO | https://www.iracing.com/cars/lamborghini-huracan-gt3-evo/ | https://s100.iracing.com/wp-content/uploads/2026/12/lamborghini-huracan-gt3-evo-feature-1024x576.jpg |
 Sports Car | McLaren 720S GT3 EVO | https://www.iracing.com/cars/mclaren-720s-gt3-evo/ | https://s100.iracing.com/wp-content/uploads/2026/09/mclaren-720s-gt3-feature-1024x576.jpg |
 Sports Car | Mercedes-AMG GT3 2020 | https://www.iracing.com/cars/mercedes-amg-gt3-2020/ | https://s100.iracing.com/wp-content/uploads/2022/05/Mercedes-AMG-GT3-2020-1024x576.jpg |
 Sports Car | Porsche 911 GT3 R (992) | https://www.iracing.com/cars/porsche-911-gt3-r-992/ | https://s100.iracing.com/wp-content/uploads/2023/06/porsche992rgt3-feature-1-1024x576.jpg |
@@ -74,6 +73,8 @@ Sports Car | Audi RS 3 LMS TCR | https://www.iracing.com/cars/audi-rs-3-lms-tcr/
 Sports Car | Hyundai Elantra N TCR | https://www.iracing.com/cars/hyundai-elantra-n-tcr/ | https://s100.iracing.com/wp-content/uploads/2021/12/hyundai-tile-1024x576.jpg |
 Sports Car | Hyundai Veloster N TCR | https://www.iracing.com/cars/hyundai-veloster-n-tcr/ | https://s100.iracing.com/wp-content/uploads/2022/03/Hyundai-Elantra-N-1024x576.jpg |
 Sports Car | Honda Civic Type R TCR | https://www.iracing.com/cars/honda-civic-type-r-tcr/ | https://s100.iracing.com/wp-content/uploads/2021/12/honda-tile-1024x576.jpg |
+Sports Car | Caterham 420R | https://www.iracing.com/cars/caterham-420r/ | https://s100.iracing.com/wp-content/uploads/2026/09/caterham-420r-feature-1024x576.jpg |
+Sports Car | Caterham Academy | https://www.iracing.com/cars/caterham-academy/ | https://s100.iracing.com/wp-content/uploads/2026/09/caterham-academy-feature-1024x576.jpg |
 Sports Car | BMW M2 Racing (G87) | https://www.iracing.com/cars/bmw-m2-racing-g87/ | https://s100.iracing.com/wp-content/uploads/2026/06/bmw-m2-racing-g87-feature-1024x576.jpg |
 Sports Car | BMW M2 CS Racing | https://www.iracing.com/cars/bmw-m2-cs-racing/ | https://s100.iracing.com/wp-content/uploads/2024/12/bmw-m2-csr-feature-1024x576.jpg |
 Sports Car | Renault Clio R.S. V | https://www.iracing.com/cars/renault-clio-rs-v/ | https://s100.iracing.com/wp-content/uploads/2023/03/renaultclio-feature-1024x576.jpg |
@@ -131,28 +132,28 @@ Prototypes | Riley Mk XX Daytona Prototype | https://www.iracing.com/cars/riley-
 Prototypes | Nissan GTP ZX-T | https://www.iracing.com/cars/nissan-gtp-zx-t/ | https://s100.iracing.com/wp-content/uploads/2016/09/Nissan-GTP-1024x576.jpg |
 Prototypes | Radical SR8 V8 | https://www.iracing.com/cars/radical-sr8-v8/ | https://s100.iracing.com/wp-content/uploads/2020/05/included_RadicalSR8V8-1024x576.jpg |
 Prototypes | SCCA Spec Racer Ford | https://www.iracing.com/cars/scca-spec-racer/ | https://s100.iracing.com/wp-content/uploads/2020/05/included_SCCASpecRacerFord-1024x576.jpg |
-Formula Car | Formula Vee – Conqueror | https://www.iracing.com/cars/formula-vee-conqueror/ | https://s100.iracing.com/wp-content/uploads/2026/06/formulavee3-feature-1024x576.jpg |
-Formula Car | Formula Vee – Sabre | https://www.iracing.com/cars/formula-vee-sabre/ | https://s100.iracing.com/wp-content/uploads/2026/06/formulavee2-feature-1024x576.jpg |
-Formula Car | Dallara IL-15 | https://www.iracing.com/cars/dallara-il-15/ | https://s100.iracing.com/wp-content/uploads/2025/09/Dallarail15-feature-1024x576.jpg |
-Formula Car | Super Formula Lights | https://www.iracing.com/cars/super-formula-lights/ | https://s100.iracing.com/wp-content/uploads/2024/03/SuperFormulaLight_feature-1024x576.jpg |
-Formula Car | Super Formula SF23 – Honda | https://www.iracing.com/cars/super-formula-sf23-honda/ | https://s100.iracing.com/wp-content/uploads/2023/09/SuperformulaSF23Honda-feature-1024x576.jpg |
-Formula Car | Super Formula SF23 – Toyota | https://www.iracing.com/cars/super-formula-sf23-toyota/ | https://s100.iracing.com/wp-content/uploads/2023/09/SuperformulaSF23-feature-1024x576.jpg |
-Formula Car | Ray FF1600 | https://www.iracing.com/cars/ray-ff1600/ | https://s100.iracing.com/wp-content/uploads/2023/02/ray-ff-1600-feature-1024x576.jpg |
 Formula Car | Mercedes-AMG F1 W13 E Performance | https://www.iracing.com/cars/mercedes-amg-w13-e-performance/ | https://s100.iracing.com/wp-content/uploads/2022/12/Mercedes-AMG-F1-W13-E-Performance-Store-Tile-v3-1024x576.jpg |
 Formula Car | Mercedes-AMG F1 W12 E Performance | https://www.iracing.com/cars/mercedes-amg-f1-w12-e-performance/ | https://s100.iracing.com/wp-content/uploads/2021/11/Mercedes-AMG-Petronas-F1-W12-E-Performance-1024x576.jpg |
-Formula Car | Indy Pro 2000 | https://www.iracing.com/cars/indy-pro-2000/ | https://s100.iracing.com/wp-content/uploads/2020/06/Indy_Pro_PM_18-1024x576.jpg |
-Formula Car | FIA F4 | https://www.iracing.com/cars/fia-f4/ | https://s100.iracing.com/wp-content/uploads/2022/03/Formula-iR-04-1024x576.jpg |
+Formula Car | Dallara IR18 INDYCAR | https://www.iracing.com/cars/dallara-ir18/ | https://s100.iracing.com/wp-content/uploads/2018/03/Dallara-IR18-3-1024x576.jpg |
 Formula Car | Dallara iR-01 | https://www.iracing.com/cars/dallara-ir01/ | https://s100.iracing.com/wp-content/uploads/2020/12/Dallara_iR_01-1024x576.jpg |
-Formula Car | Formula Vee – Classic | https://www.iracing.com/cars/formula-vee/ | https://s100.iracing.com/wp-content/uploads/2021/05/Formula-Vee-1024x576.jpg |
+Formula Car | Super Formula SF23 – Honda | https://www.iracing.com/cars/super-formula-sf23-honda/ | https://s100.iracing.com/wp-content/uploads/2023/09/SuperformulaSF23Honda-feature-1024x576.jpg |
+Formula Car | Super Formula SF23 – Toyota | https://www.iracing.com/cars/super-formula-sf23-toyota/ | https://s100.iracing.com/wp-content/uploads/2023/09/SuperformulaSF23-feature-1024x576.jpg |
+Formula Car | Formula Renault 3.5 | https://www.iracing.com/cars/formula-renault-3-5/ | https://s100.iracing.com/wp-content/uploads/2018/11/FR3.5-1024x576.jpg |
+Formula Car | Formula Renault 2.0 | https://www.iracing.com/cars/formula-renault-2-0/ | https://s100.iracing.com/wp-content/uploads/2015/07/FR20-1024x576.jpg |
+Formula Car | Dallara F3 | https://www.iracing.com/cars/dallara-f3/ | https://s100.iracing.com/wp-content/uploads/2018/11/Dallara-F3-1-1024x576.jpg |
+Formula Car | Super Formula Lights | https://www.iracing.com/cars/super-formula-lights/ | https://s100.iracing.com/wp-content/uploads/2024/03/SuperFormulaLight_feature-1024x576.jpg |
+Formula Car | Dallara IL-15 | https://www.iracing.com/cars/dallara-il-15/ | https://s100.iracing.com/wp-content/uploads/2025/09/Dallarail15-feature-1024x576.jpg |
+Formula Car | Indy Pro 2000 | https://www.iracing.com/cars/indy-pro-2000/ | https://s100.iracing.com/wp-content/uploads/2020/06/Indy_Pro_PM_18-1024x576.jpg |
 Formula Car | USF2000 | https://www.iracing.com/cars/usf2000/ | https://s100.iracing.com/wp-content/uploads/2020/06/USF_2000_PM_17-1024x576.jpg |
+Formula Car | Pro Mazda | https://www.iracing.com/cars/star-mazda/ | https://s100.iracing.com/wp-content/uploads/2012/11/Pro-Mazda-Tile-1024x576.jpg |
+Formula Car | FIA F4 | https://www.iracing.com/cars/fia-f4/ | https://s100.iracing.com/wp-content/uploads/2022/03/Formula-iR-04-1024x576.jpg |
+Formula Car | Ray FF1600 | https://www.iracing.com/cars/ray-ff1600/ | https://s100.iracing.com/wp-content/uploads/2023/02/ray-ff-1600-feature-1024x576.jpg |
+Formula Car | Skip Barber Formula 2000 | https://www.iracing.com/cars/skip-barber-formula-2000/ | https://s100.iracing.com/wp-content/uploads/2021/01/Skip-Barber-F2000-1024x576.jpg |
+Formula Car | Formula Vee – Conqueror | https://www.iracing.com/cars/formula-vee-conqueror/ | https://s100.iracing.com/wp-content/uploads/2026/06/formulavee3-feature-1024x576.jpg |
+Formula Car | Formula Vee – Sabre | https://www.iracing.com/cars/formula-vee-sabre/ | https://s100.iracing.com/wp-content/uploads/2026/06/formulavee2-feature-1024x576.jpg |
+Formula Car | Formula Vee – Classic | https://www.iracing.com/cars/formula-vee/ | https://s100.iracing.com/wp-content/uploads/2021/05/Formula-Vee-1024x576.jpg |
 Formula Car | McLaren Honda MP4-30 | https://www.iracing.com/cars/mclaren-honda-mp4-30/ | https://s100.iracing.com/wp-content/uploads/2026/09/mclaren-honda-mp4-30-feature-1024x576.jpg |
 Formula Car | Williams-Toyota FW31 | https://www.iracing.com/cars/williams-toyota-fw31/ | https://s100.iracing.com/wp-content/uploads/2012/11/Williams-FW31-1024x576.jpg |
-Formula Car | Dallara IR18 INDYCAR | https://www.iracing.com/cars/dallara-ir18/ | https://s100.iracing.com/wp-content/uploads/2018/03/Dallara-IR18-3-1024x576.jpg |
-Formula Car | Formula Renault 3.5 | https://www.iracing.com/cars/formula-renault-3-5/ | https://s100.iracing.com/wp-content/uploads/2018/11/FR3.5-1024x576.jpg |
-Formula Car | Dallara F3 | https://www.iracing.com/cars/dallara-f3/ | https://s100.iracing.com/wp-content/uploads/2018/11/Dallara-F3-1-1024x576.jpg |
-Formula Car | Formula Renault 2.0 | https://www.iracing.com/cars/formula-renault-2-0/ | https://s100.iracing.com/wp-content/uploads/2015/07/FR20-1024x576.jpg |
-Formula Car | Pro Mazda | https://www.iracing.com/cars/star-mazda/ | https://s100.iracing.com/wp-content/uploads/2012/11/Pro-Mazda-Tile-1024x576.jpg |
-Formula Car | Skip Barber Formula 2000 | https://www.iracing.com/cars/skip-barber-formula-2000/ | https://s100.iracing.com/wp-content/uploads/2021/01/Skip-Barber-F2000-1024x576.jpg |
 Formula Car | Lotus 49 | https://www.iracing.com/cars/classic-lotus-49/ | https://s100.iracing.com/wp-content/uploads/2012/11/Lotus-49-1-1024x576.jpg |
 Formula Car | Lotus 79 | https://www.iracing.com/cars/lotus-79/ | https://s100.iracing.com/wp-content/uploads/2012/11/Lotus-79-1024x576.jpg |
 Formula Car | Dallara DW12 | https://www.iracing.com/cars/dallara-dw12/ | https://s100.iracing.com/wp-content/uploads/2020/05/included_DallaraDW12-1024x576.jpg |

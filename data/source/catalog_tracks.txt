@@ -1,16 +1,19 @@
-# Snapshot of https://www.iracing.com/tracks/ (full catalog, AI and non-AI). Captured: 2026-10-29.
+# Snapshot of https://www.iracing.com/tracks/ (full catalog, AI and non-AI). Captured: 2026-12-13.
 # Columns: name | detail_url | image_url | labels
-Road America | https://www.iracing.com/tracks/road-america/ | https://s100.iracing.com/wp-content/uploads/2026/09/roadamerica-feature-350x197.jpg |
-Mid-Ohio Sports Car Course | https://www.iracing.com/tracks/mid-ohio-sports-car-course/ | https://s100.iracing.com/wp-content/uploads/2026/09/midohio-feature-350x197.jpg |
-The Milwaukee Mile | https://www.iracing.com/tracks/the-milwaukee-mile/ | https://s100.iracing.com/wp-content/uploads/2026/09/milwaukeemile-feature-350x197.jpg |
+Circuit Paul Ricard | https://www.iracing.com/tracks/circuit-paul-ricard/ | https://s100.iracing.com/wp-content/uploads/2026/12/circuit-paul-ricard-feature-350x197.jpg |
+Winchester Speedway | https://www.iracing.com/tracks/winchester-speedway/ | https://s100.iracing.com/wp-content/uploads/2026/12/winchester-feature-350x197.jpg |
+Circuit des 24 Heures du Mans | https://www.iracing.com/tracks/circuit-de-la-sarthe/ | https://s100.iracing.com/wp-content/uploads/2015/07/24hLeMans-350x197.jpg |
 Qualcomm Circuit at Naval Base Coronado | https://www.iracing.com/tracks/qualcomm-circuit-naval-base-coronado/ | https://s100.iracing.com/wp-content/uploads/2026/06/qualcomm-circuit-coronado-feature-350x197.jpg |
-WeatherTech Raceway Laguna Seca | https://www.iracing.com/tracks/weathertech-raceway-laguna-seca/ | https://s100.iracing.com/wp-content/uploads/2025/09/lagunaseca-feature-350x197.jpg |
 St Petersburg Grand Prix | https://www.iracing.com/tracks/st-petersburg-grand-prix/ | https://s100.iracing.com/wp-content/uploads/2026/03/st-petersburg-feature-350x197.jpg |
 Adelaide Street Circuit | https://www.iracing.com/tracks/adelaide-street-circuit/ | https://s100.iracing.com/wp-content/uploads/2025/12/adelaide-street-circuit-feature-350x197.jpg |
 Miami International Autodrome | https://www.iracing.com/tracks/miami-international-autodrome/ | https://s100.iracing.com/wp-content/uploads/2025/12/miami-international-autodrome-feature-350x197.jpg |
-Autódromo Hermanos Rodriguez | https://www.iracing.com/tracks/autodromo-hermanos-rodriguez/ | https://s100.iracing.com/wp-content/uploads/2025/09/mexicocity-feature-350x197.jpg |
 Shell V-Power Motorsports Park at The Bend | https://www.iracing.com/tracks/the-bend-motorsports-park/ | https://s100.iracing.com/wp-content/uploads/2025/06/the-bend-feature-350x197.jpg |
+Autódromo Hermanos Rodriguez | https://www.iracing.com/tracks/autodromo-hermanos-rodriguez/ | https://s100.iracing.com/wp-content/uploads/2025/09/mexicocity-feature-350x197.jpg |
 Portland International Raceway | https://www.iracing.com/tracks/portland-international-raceway/ | https://s100.iracing.com/wp-content/uploads/2025/03/portland-feature-350x197.jpg |
+The Milwaukee Mile | https://www.iracing.com/tracks/the-milwaukee-mile/ | https://s100.iracing.com/wp-content/uploads/2026/09/milwaukeemile-feature-350x197.jpg |
+Mid-Ohio Sports Car Course | https://www.iracing.com/tracks/mid-ohio-sports-car-course/ | https://s100.iracing.com/wp-content/uploads/2026/09/midohio-feature-350x197.jpg |
+WeatherTech Raceway Laguna Seca | https://www.iracing.com/tracks/weathertech-raceway-laguna-seca/ | https://s100.iracing.com/wp-content/uploads/2025/09/lagunaseca-feature-350x197.jpg |
+Road America | https://www.iracing.com/tracks/road-america/ | https://s100.iracing.com/wp-content/uploads/2026/09/roadamerica-feature-350x197.jpg |
 Huset’s Speedway | https://www.iracing.com/tracks/husets-speedway/ | https://s100.iracing.com/wp-content/uploads/2024/12/husets-feature-350x197.jpg |
 Thruxton Circuit | https://www.iracing.com/tracks/thruxton-circuit/ | https://s100.iracing.com/wp-content/uploads/2024/12/thruxton-feature-350x197.jpg |
 Cadwell Park Circuit | https://www.iracing.com/tracks/cadwell-park-circuit/ | https://s100.iracing.com/wp-content/uploads/2024/09/cadwell-feature-350x197.jpg |
@@ -65,7 +68,6 @@ Lernerville Speedway | https://www.iracing.com/tracks/lernerville-speedway/ | ht
 Silverstone Circuit | https://www.iracing.com/tracks/silverstone-circuit/ | https://s100.iracing.com/wp-content/uploads/2019/06/Silverstone-350x197.jpg |
 Firebird Motorsports Park | https://www.iracing.com/tracks/firebird-motorsports-park/ | https://s100.iracing.com/wp-content/uploads/2024/04/firebird-motorsports-park-feature-350x197.jpg |
 Wild West Motorsports Park | https://www.iracing.com/tracks/wild-west-motorsports-park/ | https://s100.iracing.com/wp-content/uploads/2019/06/wild-west-motorsports-park-featured-350x197.jpg |
-Circuit des 24 Heures du Mans | https://www.iracing.com/tracks/circuit-de-la-sarthe/ | https://s100.iracing.com/wp-content/uploads/2015/07/24hLeMans-350x197.jpg |
 Daytona International Speedway | https://www.iracing.com/tracks/daytona/ | https://s100.iracing.com/wp-content/uploads/2025/09/daytona-feature-350x197.jpg |
 Nürburgring Nordschleife | https://www.iracing.com/tracks/nurburgring-nordschleife/ | https://s100.iracing.com/wp-content/uploads/2014/09/Ring-Tile-NEW1.jpg |
 Indianapolis Motor Speedway | https://www.iracing.com/tracks/indianapolis-motor-speedway/ | https://s100.iracing.com/wp-content/uploads/2025/06/indianapolis-feature-350x197.jpg |
