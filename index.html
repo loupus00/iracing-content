@@ -85,6 +85,22 @@ table.det tr.fresh td{background:var(--hl)}
 table.det td.bio{white-space:normal;min-width:260px;max-width:520px;color:var(--muted)}
 table.det button.bio-t{background:none;border:0;color:inherit;cursor:pointer;text-decoration:underline;padding:0;font:inherit}
 table.det .sheet{color:var(--muted)}
+.mapbtn{appearance:none;align-self:flex-start;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 10px;font:inherit;font-size:.82rem;cursor:pointer}
+.mapbtn:focus-visible,dialog button:focus-visible,dialog input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+dialog.maps{width:min(1100px,96vw);max-height:92vh;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+dialog.maps::backdrop{background:rgba(0,0,0,.6)}
+.mhead{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+.mhead h2{margin:0;font-size:1.1rem;flex:1 1 200px}
+.mgrid{display:grid;gap:12px;padding:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.mgrid figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stack{position:relative;aspect-ratio:16/9;background:#161b24}
+.stack img{position:absolute;inset:0;width:100%;height:100%}
+.mgrid figcaption{padding:8px 10px;font-size:.85rem}
+.mgrid figcaption span{display:block;color:var(--muted);font-size:.78rem}
+.mgrid figure.big{grid-column:1/-1}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.big .zoom{cursor:zoom-out}
+.hide-turns .l-turns,.hide-pitroad .l-pitroad{display:none}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
@@ -125,7 +141,9 @@ table.det .sheet{color:var(--muted)}
   <p id="foot"></p>
 </footer>
 <script src="data/data.js"></script>
+<dialog class="maps" id="maps" aria-labelledby="maps-title"></dialog>
 <script src="data/details.js"></script>
+<script src="data/maps.js"></script>
 <script>
 (function () {
   "use strict";
@@ -226,6 +244,59 @@ table.det .sheet{color:var(--muted)}
     return box;
   }
 
+  // ---- Track layout maps ----
+  var MAPS = window.TRACK_MAPS || {};
+  var LAYER_SHOW = { turns: false, pitroad: true };
+
+  function mapsButton(r) {
+    var list = S.tab === "tracks" && MAPS[r.id];
+    if (!list) return null;
+    var b = el("button", "mapbtn", list.length === 1 ? "Track map" : "Track maps (" + list.length + ")");
+    b.type = "button";
+    b.addEventListener("click", function () { openMaps(r.name, list); });
+    return b;
+  }
+
+  function openMaps(title, list) {
+    var d = $("maps");
+    d.textContent = "";
+    var grid = el("div", "mgrid");
+    var head = el("div", "mhead");
+    var h = el("h2", null, title); h.id = "maps-title"; head.appendChild(h);
+    function classes() { d.classList.toggle("hide-turns", !LAYER_SHOW.turns); d.classList.toggle("hide-pitroad", !LAYER_SHOW.pitroad); }
+    [["turns", "Turn numbers"], ["pitroad", "Pit road"]].forEach(function (p) {
+      var lab = el("label"), cb = el("input"); cb.type = "checkbox"; cb.checked = LAYER_SHOW[p[0]];
+      cb.addEventListener("change", function () { LAYER_SHOW[p[0]] = cb.checked; classes(); });
+      lab.appendChild(cb); lab.appendChild(document.createTextNode(" " + p[1])); head.appendChild(lab);
+    });
+    var x = el("button", "mapbtn", "Close"); x.type = "button"; x.addEventListener("click", function () { d.close(); }); head.appendChild(x);
+    d.appendChild(head);
+    list.forEach(function (m) {
+      var name = m.name || title;
+      var fig = el("figure"), zoom = el("button", "zoom"), stack = el("div", "stack");
+      zoom.type = "button"; zoom.setAttribute("aria-label", "Enlarge or shrink " + name);
+      m.layers.forEach(function (layer) {
+        var img = el("img", "l-" + layer); img.loading = "lazy"; img.src = "images/maps/" + m.id + "/" + layer + ".svg";
+        img.alt = layer === "active" ? name + " track map" : "";
+        stack.appendChild(img);
+      });
+      zoom.appendChild(stack);
+      zoom.addEventListener("click", function () { fig.classList.toggle("big"); fig.scrollIntoView({ block: "nearest" }); });
+      fig.appendChild(zoom);
+      var cap = el("figcaption", null, name);
+      var stats = [];
+      if (m.mi) stats.push((m.mi * 1.609344).toFixed(2) + " km", m.mi.toFixed(2) + " mi");
+      if (m.turns) stats.push(m.turns + " turns");
+      cap.appendChild(el("span", null, stats.join(" · ")));
+      fig.appendChild(cap);
+      grid.appendChild(fig);
+    });
+    d.appendChild(grid);
+    classes();
+    d.showModal();
+    d.scrollTop = 0;
+  }
+
   function card(r) {
     var isCar = S.tab === "cars";
     var fresh = !!(r.ai_added && r.ai_added === LATEST);
@@ -290,6 +361,8 @@ table.det .sheet{color:var(--muted)}
     if (r.legacy === "yes") chips.appendChild(chip("Legacy", "legacy"));
     if (r.status !== "active") chips.appendChild(chip("Removed " + (r.removed_on || ""), "legacy"));
     body.appendChild(chips);
+    var mb = mapsButton(r);
+    if (mb) body.appendChild(mb);
     c.appendChild(body);
     c.appendChild(specsBlock(r, isCar));
     return c;
@@ -384,6 +457,8 @@ table.det .sheet{color:var(--muted)}
           if (r.detail_url) { var a = el("a", null, v); a.href = r.detail_url; a.target = "_blank"; a.rel = "noopener"; a.style.color = "inherit"; td.appendChild(a); }
           else td.textContent = v;
           if (r.legacy === "yes") td.appendChild(chip("Legacy", "legacy"));
+          var mb = mapsButton(r);
+          if (mb) { td.appendChild(el("br")); td.appendChild(mb); }
         } else if (c[2] === "b") {
           td = el("td", "bio");
           if (v) {
@@ -476,6 +551,7 @@ table.det .sheet{color:var(--muted)}
     "iracing.com/cars and /tracks for the catalog, car categories and thumbnails (images belong to iRacing). " +
     "Car class comes from the iRacing Wiki; track types are the wiki's layout tags. " +
     "Specs and descriptions in the Details view: iRacing Wiki (iracing.fandom.com), community-written. " +
+    "Layout maps are iRacing's artwork, via github.com/meowmachine/racing-track-maps-vector (collected May 2026). " +
     "Not affiliated with iRacing.";
   try { var sv = localStorage.getItem("iracing-view"); if (sv === "list" || sv === "details") { S.view = sv; } } catch (e) { /* ignore */ }
   $("v-grid").setAttribute("aria-pressed", String(S.view === "grid"));

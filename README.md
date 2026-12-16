@@ -122,3 +122,10 @@ Add a line to `data/overrides/cars.csv` (`id,category,car_class`) or `data/overr
 - `scripts/run_update.sh` update, then commit and push if changed
 - `data/source/*.txt` the last captured pages. `catalog_cars.txt` and `catalog_tracks.txt` were seeded from a
   text rendering of the iracing.com pages (2026-10-29) and are replaced by the first successful live run.
+
+## Track layout maps
+
+Each track card has a "Track maps" button. The SVG layers are in `images/maps/<layout id>/` and the index is
+`data/maps.js`. They come from https://github.com/meowmachine/racing-track-maps-vector (collected May 2026)
+and are iRacing's artwork. To refresh, clone that repository and run
+`python3 scripts/build_maps.py <path to the clone>`. The weekly job does not update them.
