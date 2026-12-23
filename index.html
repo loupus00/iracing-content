@@ -120,6 +120,7 @@ dialog.maps::backdrop{background:rgba(0,0,0,.6)}
     <select id="f-surface" aria-label="Surface"></select>
     <select id="f-group" aria-label="Category"></select>
     <select id="f-class" aria-label="Car class"></select>
+    <select id="f-engine" aria-label="Engine location"></select>
     <select id="f-rain" aria-label="Rain"></select>
     <select id="f-sort" aria-label="Sort">
       <option value="name">Sort: name</option>
@@ -151,7 +152,7 @@ dialog.maps::backdrop{background:rgba(0,0,0,.6)}
   var D = window.AI_DATA || { meta: {}, cars: [], tracks: [] };
   var X = window.DETAILS || { cars: {}, tracks: {}, credit: "" };
   var $ = function (id) { return document.getElementById(id); };
-  var S = { tab: "cars", ai: "yes", view: "grid", dsort: { key: "name", dir: 1 }, open: {}, sort: "name", q: "", surface: "", group: "", klass: "", rain: "", hideLegacy: false, showRemoved: false };
+  var S = { tab: "cars", ai: "yes", view: "grid", dsort: { key: "name", dir: 1 }, open: {}, sort: "name", q: "", surface: "", group: "", klass: "", engine: "", rain: "", hideLegacy: false, showRemoved: false };
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -201,6 +202,9 @@ dialog.maps::backdrop{background:rgba(0,0,0,.6)}
   // Values for the "category / type" filter: car category, or each individual track type tag
   function groupVals(r, isCar) { return isCar ? [r.category] : trackTypes(r); }
 
+  // Engine location from the iRacing Wiki specs ("Front-Engine", "Mid-Engine", "Rear-Engine"); "unknown" when the wiki has none.
+  function engineLoc(r) { return ((X.cars || {})[r.id] || {}).engine_loc || "unknown"; }
+
   function rows() { return S.tab === "cars" ? D.cars : D.tracks; }
 
   // ISO date (YYYY-MM-DD) -> M/D/YYYY without any time-zone conversion
@@ -220,6 +224,7 @@ dialog.maps::backdrop{background:rgba(0,0,0,.6)}
     if (S.surface && r.surface !== S.surface) return false;
     if (S.group && groupVals(r, isCar).indexOf(S.group) === -1) return false;
     if (isCar && S.klass && classOf(r) !== S.klass) return false;
+    if (isCar && S.engine && engineLoc(r) !== S.engine) return false;
     if (S.rain === "yes" && !rainFlag(r, isCar)) return false;
     if (S.rain === "no" && (rainFlag(r, isCar) || !rainKnown(r))) return false;
     if (S.q) {
@@ -382,12 +387,20 @@ dialog.maps::backdrop{background:rgba(0,0,0,.6)}
          uniq([].concat.apply([], list.map(function (r) { return groupVals(r, isCar); }))));
     fill($("f-class"), "All classes", uniq(list.map(classOf)));
     $("f-class").style.display = isCar ? "" : "none";
+    var eng = $("f-engine");
+    eng.textContent = "";
+    var locs = uniq(list.map(engineLoc)).filter(function (v) { return v !== "unknown"; });
+    [["", "All engine locations"]].concat(locs.map(function (v) { return [v, v.replace("-Engine", " engine")]; }))
+      .concat([["unknown", "Engine location unknown"]]).forEach(function (p) {
+        var o = el("option", null, p[1]); o.value = p[0]; eng.appendChild(o);
+      });
+    eng.style.display = isCar ? "" : "none";
     var rain = $("f-rain");
     rain.textContent = "";
     [["", "Rain: any"], ["yes", "Rain enabled"], ["no", "Not rain enabled"]].forEach(function (p) {
       var o = el("option", null, p[1]); o.value = p[0]; rain.appendChild(o);
     });
-    S.surface = S.group = S.klass = S.rain = "";
+    S.surface = S.group = S.klass = S.engine = S.rain = "";
   }
 
   // ---- Details table ----
@@ -540,6 +553,7 @@ dialog.maps::backdrop{background:rgba(0,0,0,.6)}
   $("f-surface").addEventListener("change", function (e) { S.surface = e.target.value; render(); });
   $("f-group").addEventListener("change", function (e) { S.group = e.target.value; render(); });
   $("f-class").addEventListener("change", function (e) { S.klass = e.target.value; render(); });
+  $("f-engine").addEventListener("change", function (e) { S.engine = e.target.value; render(); });
   $("f-rain").addEventListener("change", function (e) { S.rain = e.target.value; render(); });
   $("f-legacy").addEventListener("change", function (e) { S.hideLegacy = e.target.checked; render(); });
   $("f-removed").addEventListener("change", function (e) { S.showRemoved = e.target.checked; render(); });
