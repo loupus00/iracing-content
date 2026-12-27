@@ -1,4 +1,4 @@
-# Snapshot of https://www.iracing.com/tracks/ (full catalog, AI and non-AI). Captured: 2026-12-13.
+# Snapshot of https://www.iracing.com/tracks/ (full catalog, AI and non-AI). Captured: 2026-12-27.
 # Columns: name | detail_url | image_url | labels
 Circuit Paul Ricard | https://www.iracing.com/tracks/circuit-paul-ricard/ | https://s100.iracing.com/wp-content/uploads/2026/12/circuit-paul-ricard-feature-350x197.jpg |
 Winchester Speedway | https://www.iracing.com/tracks/winchester-speedway/ | https://s100.iracing.com/wp-content/uploads/2026/12/winchester-feature-350x197.jpg |
@@ -75,7 +75,7 @@ Autódromo Internazionale Enzo e Dino Ferrari | https://www.iracing.com/tracks/a
 Tsukuba Circuit | https://www.iracing.com/tracks/tsukuba-circuit/ | https://s100.iracing.com/wp-content/uploads/2020/05/included_TsukubaCircuit-350x197.jpg |
 Chili Bowl | https://www.iracing.com/tracks/chili-bowl/ | https://s100.iracing.com/wp-content/uploads/2024/04/chilibowl-feature-350x197.jpg |
 Mount Panorama Circuit | https://www.iracing.com/tracks/mount-panorama-circuit/ | https://s100.iracing.com/wp-content/uploads/2013/01/update_MountPanoramaCircuit-350x197.jpg |
-Charlotte Motor Speedway | https://www.iracing.com/tracks/charlotte-roval/ | https://s100.iracing.com/wp-content/uploads/2018/12/charlottemotorspeedway-feature-350x197.jpg |
+Charlotte Motor Speedway | https://www.iracing.com/tracks/charlotte-motor-speedway/ | https://s100.iracing.com/wp-content/uploads/2018/12/charlottemotorspeedway-feature-350x197.jpg |
 Kokomo Speedway | https://www.iracing.com/tracks/kokomo-speedway/ | https://s100.iracing.com/wp-content/uploads/2018/08/Kokomo-Tile.jpg |
 Snetterton Circuit | https://www.iracing.com/tracks/snetterton-circuit/ | https://s100.iracing.com/wp-content/uploads/2024/03/snetterton-image-included.jpg |
 Eldora Speedway | https://www.iracing.com/tracks/eldora-speedway/ | https://s100.iracing.com/wp-content/uploads/2016/04/Eldora-Tile1-350x197.jpg |
